@@ -1,0 +1,41 @@
+.hero {
+  min-height: 80vh;
+
+  background-image: url(../../assets/photos/herobas.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+.overlay {
+  min-height: 80vh;
+
+  display: flex;
+  align-items: center;
+
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.content {
+  max-width: 700px;
+
+  padding-left: 80px;
+
+  color: white;
+}
+
+.content h1 {
+  font-size: 4rem;
+  line-height: 1.1;
+  max-width: 700px;
+}
+
+.content p {
+  font-size: 1.3rem;
+  margin-bottom: 30px;
+}
+
+.content button {
+  padding: 14px 28px;
+  font-size: 1rem;
+  cursor: pointer;
+}

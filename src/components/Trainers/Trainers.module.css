@@ -1,0 +1,47 @@
+.trainers {
+  padding: 100px 40px;
+}
+
+.trainers h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 60px;
+}
+
+.grid {
+  max-width: 1200px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.card {
+  text-align: center;
+}
+
+.photo {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+
+  background-color: #d9d9d9;
+  border-radius: 16px;
+
+  margin-bottom: 20px;
+}
+
+.card h3 {
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #666;
+}
+
+.link {
+  display: flex;
+  justify-self: center;
+  text-decoration: none;
+  grid-column: 2;
+}

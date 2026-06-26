@@ -1,0 +1,43 @@
+.about {
+  padding: 100px 40px;
+  background-color: #f8fafc;
+}
+
+.about h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 60px;
+}
+
+.grid {
+  max-width: 1200px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.item {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+
+  text-align: center;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.item span {
+  font-size: 3rem;
+}
+
+.item h3 {
+  margin-top: 20px;
+  margin-bottom: 12px;
+}
+
+.item p {
+  color: #666;
+  line-height: 1.5;
+}

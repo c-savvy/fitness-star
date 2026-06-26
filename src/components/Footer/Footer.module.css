@@ -1,0 +1,31 @@
+.footer {
+  margin-top: 100px;
+  background-color: #0f172a;
+  color: white;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+
+  padding: 60px 40px;
+
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.container h3,
+.container h4 {
+  margin-bottom: 15px;
+}
+
+.container p {
+  margin-bottom: 8px;
+}
+
+.bottom {
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
