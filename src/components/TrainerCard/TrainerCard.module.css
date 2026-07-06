@@ -1,0 +1,41 @@
+.card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+
+    box-shadow: 0 8px 24px rgba(0,0,0,.08);
+
+    transition: .3s;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.image {
+    width: 100%;
+    height: 320px;
+
+    object-fit: cover;
+}
+
+.content {
+    padding: 20px;
+}
+
+.content h3 {
+    margin-bottom: 10px;
+}
+
+.position {
+    color: #0095d9;
+    font-weight: 600;
+
+    margin-bottom: 12px;
+}
+
+.description {
+    color: #666;
+    line-height: 1.6;
+}
