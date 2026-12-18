@@ -1,31 +1,149 @@
+
 .footer {
-  margin-top: 100px;
-  background-color: #0f172a;
-  color: white;
+  background: #171717;
+  color: #fff;
+  margin-top: 0;
 }
 
 .container {
-  max-width: 1200px;
+  max-width: 1280px;
   margin: 0 auto;
+  padding: 80px 40px;
 
-  padding: 60px 40px;
-
-  display: flex;
-  justify-content: space-between;
-  gap: 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 0.9fr 1.7fr;
+  gap: 36px;
 }
 
-.container h3,
+
+.brand h3 {
+  margin: 0 0 18px;
+  font-family: "Gilroy", sans-serif;
+  font-size: 1.8rem;
+  font-weight: 800;
+}
+
 .container h4 {
-  margin-bottom: 15px;
+  margin: 0 0 22px;
+  font-family: "Gilroy", sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
 }
 
 .container p {
-  margin-bottom: 8px;
+  margin: 0 0 12px;
+  color: #aaa;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.contacts a,
+.info a {
+  display: block;
+  width: fit-content;
+  margin-bottom: 12px;
+  color: #aaa;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.contacts a:hover,
+.info a:hover {
+  color: #fff;
+}
+
+.info h4:not(:first-child) {
+  margin-top: 32px;
+}
+
+.map {
+  width: 100%;
+  min-width: 0;
+  height: 360px;
+  overflow: hidden;
+}
+
+.map iframe {
+  display: block;
+  width: 100%;
+  min-width: 100%;
+  height: 100%;
+  border: 0;
 }
 
 .bottom {
-  text-align: center;
-  padding: 20px;
-  border-top: 1px solid rgba(255,255,255,0.1);
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 24px 40px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+
+  border-top: 1px solid #383838;
+}
+
+.bottom p {
+  margin: 0;
+  color: #777;
+  font-size: 0.85rem;
+}
+
+.bottom div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.bottom a {
+  color: #777;
+  font-size: 0.85rem;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.bottom a:hover {
+  color: #fff;
+}
+
+@media (max-width: 1000px) {
+  .container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 48px 32px;
+  }
+
+  .map {
+    height: 320px;
+  }
+}
+
+@media (max-width: 600px) {
+  .map {
+    height: 300px;
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    grid-template-columns: 1fr;
+    padding: 60px 24px;
+    gap: 36px;
+  }
+
+  .map {
+    height: 280px;
+  }
+
+  .bottom {
+    padding: 24px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .bottom div {
+    flex-direction: column;
+    gap: 12px;
+  }
 }

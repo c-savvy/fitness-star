@@ -5,14 +5,29 @@ export const Hero = () => {
     <section className={styles.hero}>
       <div className={styles.overlay}>
         <div className={styles.content}>
-          <h1>Спортивный комплекс с бассейном</h1>
+          <span className={styles.eyebrow}>
+            БАССЕЙН · ФИТНЕС · ГРУППОВЫЕ ЗАНЯТИЯ
+          </span>
+
+          <h1>
+            МЕСТО ДЛЯ
+            <br />
+            ТВОЕГО
+            <br />
+            ДВИЖЕНИЯ.
+          </h1>
 
           <p>
-            Плавание для детей и взрослых.
-            Групповые и индивидуальные занятия.
+            Плавание, фитнес и активный отдых
+            для детей и взрослых.
           </p>
 
-          <button>Записаться</button>
+          <button onClick={() => {
+              document.getElementById("cta")?.scrollIntoView({
+                  behavior: "smooth",
+              });}}>
+              Оставить заявку или задать вопрос
+          </button>
         </div>
       </div>
     </section>

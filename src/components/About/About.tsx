@@ -2,40 +2,52 @@ import styles from "./About.module.css";
 
 export const About = () => {
   return (
-    <section className={styles.about}>
-      <h2>Почему выбирают нас</h2>
+    <section className={styles.about} id="about">
+      <div className={styles.content}>
+        <span className={styles.eyebrow}>О НАС</span>
 
-      <div className={styles.grid}>
-        <div className={styles.item}>
-          <span>🏊</span>
-          <h3>Современный бассейн</h3>
-          <p>
-            Комфортные условия для тренировок и свободного плавания.
-          </p>
+        <h2>
+          ДВИГАЙСЯ К СВОЕЙ ЦЕЛИ.
+          <br />
+          НА СВОИХ УСЛОВИЯХ.
+        </h2>
+
+        <p className={styles.description}>
+          Мы не продаём абонементы, а даём возможность
+          выбирать, как и когда двигаться к своей цели!
+        </p>
+      </div>
+      <div className={styles.features}>
+        <div className={styles.feature}>
+          <span className={styles.number}>01</span>
+          <div>
+            <h3>Два бассейна</h3>
+            <p>Большой бассейн — 25 метров и 5 дорожек. Отдельный бассейн для детей.</p>
+          </div>
         </div>
 
-        <div className={styles.item}>
-          <span>👨‍🏫</span>
-          <h3>Опытные тренеры</h3>
-          <p>
-            Индивидуальный подход к детям и взрослым любого уровня подготовки.
-          </p>
+        <div className={styles.feature}>
+          <span className={styles.number}>02</span>
+          <div>
+            <h3>Финская сауна</h3>
+            <p>Место для отдыха и восстановления после тренировок.</p>
+          </div>
         </div>
 
-        <div className={styles.item}>
-          <span>💧</span>
-          <h3>Чистая вода</h3>
-          <p>
-            Современная система фильтрации и постоянный контроль качества.
-          </p>
+        <div className={styles.feature}>
+          <span className={styles.number}>03</span>
+          <div>
+            <h3>Тренажёрный зал</h3>
+            <p>Пространство для самостоятельных занятий и работы над собой.</p>
+          </div>
         </div>
 
-        <div className={styles.item}>
-          <span>📍</span>
-          <h3>Удобное расположение</h3>
-          <p>
-            Легко добраться на автомобиле или общественном транспорте.
-          </p>
+        <div className={styles.feature}>
+          <span className={styles.number}>04</span>
+          <div>
+            <h3>20+ групповых направлений</h3>
+            <p>Разнообразные занятия доступны по Клубной карте.</p>
+          </div>
         </div>
       </div>
     </section>

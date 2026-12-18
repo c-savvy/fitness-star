@@ -1,0 +1,72 @@
+:root {
+    /* Основные цвета */
+    --color-primary: #2da8c8;
+    --color-primary-hover: #2293af;
+
+    --color-text: #222222;
+    --color-text-light: #5d6b78;
+
+    --color-background: #ffffff;
+    --color-section: #f7fbfc;
+    --color-card: #ffffff;
+
+    --color-border: #e7edf1;
+
+    /* Тени */
+    --shadow-sm: 0 4px 16px rgba(0,0,0,.05);
+    --shadow-md: 0 10px 35px rgba(0,0,0,.08);
+    --shadow-lg: 0 20px 50px rgba(0,0,0,.10);
+
+    /* Скругления */
+    --radius-sm: 12px;
+    --radius-md: 20px;
+    --radius-lg: 28px;
+
+    /* Отступы */
+    --section-padding: 100px;
+    --container-width: 1280px;
+
+    /* Анимации */
+    --transition: .3s ease;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+
+    font-family:
+        "Inter",
+        "Helvetica Neue",
+        Helvetica,
+        Arial,
+        sans-serif;
+
+    color: var(--color-text);
+    background: var(--color-background);
+
+    line-height: 1.6;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}

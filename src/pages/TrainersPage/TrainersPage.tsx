@@ -9,11 +9,13 @@ import { trainers } from "../../assets/data/trainers";
 import styles from "./TrainersPage.module.css";
 import { TrainerModal } from "../../components/TrainerModal/TrainerModal";
 import type { Trainer } from "../../types/trainer";
+import { useNavigate } from "react-router-dom";
 
 export const TrainersPage = () => {
 
     const [selectedTrainer, setSelectedTrainer] =
     useState<Trainer | null>(null);
+    const navigate = useNavigate();
 
     return (
 
@@ -22,7 +24,7 @@ export const TrainersPage = () => {
 
             <main className={styles.page}>
 
-                <h1>Наши тренеры</h1>
+                <h1>Тренерский состав</h1>
 
                 <p className={styles.subtitle}>
                     Познакомьтесь с нашей профессиональной командой.
@@ -49,6 +51,12 @@ export const TrainersPage = () => {
             />
 
             <Footer />
+
+            <button className={styles.backButton}
+            onClick={() => navigate("/")}>
+            <span>←</span>
+            На главную
+            </button>
 
         </>
         

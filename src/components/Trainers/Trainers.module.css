@@ -1,11 +1,19 @@
+
 .trainers {
   padding: 100px 40px;
+  background: #f5f5f3;
+  color: #171717;
 }
 
 .trainers h2 {
+  margin: 0 0 60px;
+
+  font-family: "Gilroy", sans-serif;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.035em;
   text-align: center;
-  font-size: 2.5rem;
-  margin-bottom: 60px;
 }
 
 .grid {
@@ -13,35 +21,55 @@
   margin: 0 auto;
 
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 30px;
 }
 
-.card {
-  text-align: center;
-}
+.button {
+  display: block;
+  width: fit-content;
+  margin: 56px auto 0;
+  padding: 16px 32px;
 
-.photo {
-  width: 100%;
-  aspect-ratio: 1 / 1;
+  border: 1px solid #171717;
 
-  background-color: #d9d9d9;
-  border-radius: 16px;
-
-  margin-bottom: 20px;
-}
-
-.card h3 {
-  margin-bottom: 10px;
-}
-
-.card p {
-  color: #666;
-}
-
-.link {
-  display: flex;
-  justify-self: center;
+  color: #171717;
+  font-size: 0.95rem;
+  font-weight: 600;
   text-decoration: none;
-  grid-column: 2;
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease;
+}
+
+.button:hover {
+  background: #171717;
+  color: #fff;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+}
+
+@media (max-width: 600px) {
+  .trainers {
+    padding: 80px 24px;
+  }
+
+  .trainers h2 {
+    margin-bottom: 36px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .button {
+    margin-top: 40px;
+  }
 }

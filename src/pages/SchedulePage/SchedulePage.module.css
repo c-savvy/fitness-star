@@ -1,0 +1,338 @@
+.page {
+  padding-top: 120px;
+  background: #f5f5f3;
+  color: #171717;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.hero {
+  padding: 100px 40px 120px;
+}
+
+.eyebrow {
+  display: block;
+  margin-bottom: 28px;
+
+  font-family: "Gilroy", sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #777;
+}
+
+.hero h1 {
+  max-width: 1100px;
+  margin: 0 0 32px;
+
+  font-family: "Gilroy", sans-serif;
+  font-size: clamp(3.5rem, 8vw, 7rem);
+  font-weight: 800;
+  line-height: 0.9;
+  letter-spacing: -0.035em;
+}
+
+.hero p {
+  max-width: 600px;
+  margin: 0;
+
+  font-size: 1.25rem;
+  line-height: 1.6;
+  color: #555;
+}
+    .navigation {
+  padding: 0 40px;
+  border-bottom: 1px solid #d8d8d5;
+}
+
+.navigation .container {
+  display: flex;
+  gap: 48px;
+}
+
+.navigation a {
+  position: relative;
+  display: block;
+  padding: 24px 0;
+
+  color: #666;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+
+  transition: color 0.25s ease;
+}
+
+.navigation a:hover {
+  color: #171717;
+}
+
+.navigation a::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+
+  width: 0;
+  height: 2px;
+  background: #171717;
+
+  transition: width 0.25s ease;
+}
+
+.navigation a:hover::after {
+  width: 100%;
+}
+
+.scheduleSection {
+  padding: 80px 0;
+  scroll-margin-top: 120px;
+  border-bottom: 1px solid #d8d8d5;
+}
+
+.scheduleSection h2 {
+  margin: 0 0 16px;
+
+  font-family: "Gilroy", sans-serif;
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.035em;
+}
+
+.scheduleSection p {
+  margin: 0;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #666;
+}
+
+.scheduleSection iframe {
+  display: block;
+  width: 100%;
+  min-height: 800px;
+  margin-top: 40px;
+  border: 1px solid #666;
+  background: white;
+}
+
+/* Информация о групповых программах */
+
+.programInfo {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px 60px;
+  margin-top: 60px;
+  padding: 48px;
+  background: #fff;
+}
+
+.programInfo h3 {
+  margin: 0 0 14px;
+  font-family: "Gilroy", sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.programInfo p {
+  margin: 0 0 12px;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #666;
+}
+
+.programInfo a {
+  color: #171717;
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.programInfo a:hover {
+  text-decoration: underline;
+}
+
+/* Расшифровка программ */
+
+.programDetails {
+  margin-top: 24px;
+  background: #fff;
+}
+
+.programDetails summary {
+  padding: 28px 32px;
+  cursor: pointer;
+  font-family: "Gilroy", sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  list-style: none;
+}
+
+.programDetails summary::-webkit-details-marker {
+  display: none;
+}
+
+.programDetails summary::after {
+  content: "+";
+  float: right;
+  font-size: 1.5rem;
+  font-weight: 400;
+}
+
+.programDetails[open] summary::after {
+  content: "−";
+}
+
+.programTable {
+  padding: 0 32px 24px;
+}
+
+.programRow {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 32px;
+  padding: 24px 0;
+  border-top: 1px solid #e5e5e2;
+}
+
+.programRow h3 {
+  margin: 0;
+  font-family: "Gilroy", sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.programRow p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #666;
+}
+
+.lanesNotice {
+  margin-top: 28px;
+  padding: 28px 32px;
+  background: #fff;
+  border-left: 3px solid #171717;
+}
+
+.lanesNotice span {
+  display: block;
+  margin-bottom: 10px;
+  font-family: "Gilroy", sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #777;
+}
+
+.lanesNotice p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #171717;
+}
+.backButton {
+  position: fixed;
+  right: 28px;
+  bottom: 28px;
+  z-index: 100;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 14px 22px;
+  border: none;
+  border-radius: 50px;
+
+  background: #171717;
+  color: white;
+
+  font: inherit;
+  font-weight: 500;
+  cursor: pointer;
+
+  transition:
+    background .25s ease,
+    transform .25s ease;
+}
+
+.backButton:hover {
+  background: #333;
+  transform: translateY(-3px);
+}
+
+@media (max-width: 600px) {
+  .backButton {
+    right: 16px;
+    bottom: calc(16px + env(safe-area-inset-bottom));
+    padding: 12px 18px;
+    font-size: .9rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .lanesNotice {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 700px) {
+  .programInfo {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    margin-top: 36px;
+    padding: 28px 24px;
+  }
+
+  .programDetails summary {
+    padding: 24px;
+    font-size: 1.05rem;
+  }
+
+  .programTable {
+    padding: 0 24px 16px;
+  }
+
+  .programRow {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 20px 0;
+  }
+}
+
+@media (max-width: 700px) {
+  .navigation {
+    padding: 0 24px;
+    overflow-x: auto;
+  }
+
+  .navigation .container {
+    width: max-content;
+    gap: 28px;
+  }
+
+  .navigation a {
+    white-space: nowrap;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding: 80px 24px;
+  }
+
+  .hero h1 {
+    font-size: clamp(3rem, 12vw, 5rem);
+  }
+
+  .hero p {
+    font-size: 1.05rem;
+  }
+  
+}

@@ -2,6 +2,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 import { Home } from "./pages/Home";
 import { TrainersPage } from "./pages/TrainersPage/TrainersPage";
+import { SchedulePage } from "./pages/SchedulePage/SchedulePage";
 
 function App() {
   return (
@@ -17,6 +18,8 @@ function App() {
           path="/trainers"
           element={<TrainersPage />}
         />
+
+        <Route path="/schedule" element={<SchedulePage />} />
 
       </Routes>
     </BrowserRouter>

@@ -1,5 +1,5 @@
+
 import type { Service } from "../../types/service";
-import { ImageCarousel } from "../ImageCarousel/ImageCarousel.tsx"
 
 import styles from "./ServiceCard.module.css";
 
@@ -9,14 +9,16 @@ type Props = {
 
 export const ServiceCard = ({ service }: Props) => {
   return (
-    <div className={styles.card}>
-      <ImageCarousel images={service.images} />
+    <article className={styles.card}>
+      <img
+        src={service.images[0]}
+        alt={service.title}
+        className={styles.image}
+      />
 
-      <div className={styles.content}>
+      <div className={styles.overlay}>
         <h3>{service.title}</h3>
-
-        <p>{service.description}</p>
       </div>
-    </div>
+    </article>
   );
 };
